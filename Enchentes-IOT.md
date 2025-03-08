@@ -33,3 +33,4 @@ O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Bra
 
 # Cronograma de Desenvolvimento
 
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/98ba0458db8791f2cbff740acad6362895edbd44/CronogramaEnchentes.png)
