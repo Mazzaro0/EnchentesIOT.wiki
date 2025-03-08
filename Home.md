@@ -41,8 +41,8 @@ O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Bra
 
 **Thiago Monteiro Tinoni** - Product Owner (P.O.)
 
-**Angelo Gabriel Vasconcelos Baptista** - Desenvolvedor
+**Angelo Gabriel Vasconcelos Baptista** - Desenvolvedor Frontend / Mobile
 
-**Juan Caio Paronitti Galera** - Desenvolvedor
+**Juan Caio Paronitti Galera** - Desenvolvedor Backend
 
-**Giulliano Mazzaro de Camargo** - Desenvolvedor
+**Giulliano Mazzaro de Camargo** - Desenvolvedor IoT / Firmware
