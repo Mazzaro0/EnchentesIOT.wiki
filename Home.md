@@ -1,1 +1,36 @@
-Welcome to the EnchentesIOT wiki!
+# Visão Geral
+
+O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Brasil por meio de um sistema inteligente composto por uma placa IoT para medições de níveis de chuva e um aplicativo mobile que recebe e processa essas informações. O objetivo é proporcionar maior segurança à população e auxiliar agentes públicos na gestão de riscos.
+
+# Objetivos
+
+* Reduzir perdas causadas por enchentes com um protótipo de baixo custo.
+* Utilizar cálculos e métricas para previsão de alagamentos.
+* Desenvolver e testar o sistema em 5 meses.
+* Alertar cidadãos e agentes públicos sobre riscos iminentes.
+
+# Software
+
+* Placa IoT para medir e enviar informações sobre níveis de chuva.
+* Aplicativo mobile para usuários acompanharem a situação das chuvas em tempo real.
+* Integração com API do Climatempo para validação dos dados coletados.
+
+# Requisitos Funcionais (RF)
+
+* RF01 - A placa deve medir os níveis de chuva.
+* RF02 - A placa deve enviar informações do nível da chuva para o servidor.
+* RF03 - A placa deve alertar níveis alarmantes de chuva para os usuários.
+* RF04 - O sistema deve emitir um sinal quando ajuda estiver a caminho.
+* RF05 - O aplicativo deve permitir o cadastro de usuários.
+* RF06 - O aplicativo deve permitir login dos usuários.
+* RF07 - Após um temporal, as informações devem ser armazenadas.
+* RF08 - A placa deve conferir dados com a API do Climatempo.
+
+# Requisitos Não Funcionais (RNF)
+
+* RNF01 - Apenas agentes de segurança pública podem emitir um sinal de pedido de ajuda.
+* RNF02 - A placa enviará informações somente em caso de chuvas moderadas ou fortes.
+
+# Cronograma de Desenvolvimento
+
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/98ba0458db8791f2cbff740acad6362895edbd44/CronogramaEnchentes.png)
