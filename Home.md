@@ -37,6 +37,10 @@ O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Bra
 
 ![](https://github.com/Mazzaro0/EnchentesIOT/blob/98ba0458db8791f2cbff740acad6362895edbd44/CronogramaEnchentes.png)
 
+# Conclusão
+
+O **Enchentes IoT** é uma solução inovadora para mitigar os impactos das chuvas intensas no Brasil. Com um sistema acessível e eficiente, buscamos oferecer alertas em tempo real e melhorar a segurança da população. O sucesso do projeto depende do comprometimento da equipe e da colaboração entre cidadãos, agentes públicos e prefeituras.
+
 # Equipe do Projeto
 
 **Thiago Monteiro Tinoni** - Product Owner (P.O.)
@@ -46,3 +50,6 @@ O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Bra
 **Juan Caio Paronitti Galera** - Desenvolvedor Backend
 
 **Giulliano Mazzaro de Camargo** - Desenvolvedor IoT / Firmware
+
+
+
