@@ -35,7 +35,7 @@ O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Bra
 * RNF01 - Apenas agentes de segurança pública podem emitir um sinal de pedido de ajuda.
 * RNF02 - A placa enviará informações somente em caso de chuvas moderadas ou fortes.
 
-# Lista de Itens de Configurações
+# Lista de Itens de Configurações (IC'S)
 
 **Hardware:**
 
