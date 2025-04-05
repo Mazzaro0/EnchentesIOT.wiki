@@ -37,8 +37,6 @@ O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Bra
 
 # Lista de Itens de Configurações
 
-Os principais Itens de Configuração (ICs) são os elementos fundamentais que serão versionados, controlados e monitorados ao longo do projeto. Eles incluem:
-
 **Hardware:**
 
 Placa IoT (ESP32)
@@ -49,9 +47,9 @@ Sensores de pressão de água
 **Software:**
 
 Aplicativo mobile para usuários (frontend e backend)
-API de integração (ex: Climatempo)
-Sistema de alertas (backend)
-Banco de dados para armazenamento de históricos climáticos
+API de integração (Climatempo)
+Sistema de alertas (Backend)
+Banco de dados
 
 **Documentação:**
 
