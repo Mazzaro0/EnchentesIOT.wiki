@@ -39,32 +39,25 @@ O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Bra
 
 **Hardware:**
 
-Placa IoT (ESP32)
-Pluviômetro
-Microcontrolador para leitura e envio de dados
-Sensores de pressão de água
+* Placa IoT (ESP32)
+* Pluviômetro
+* Microcontrolador para leitura e envio de dados
+* Sensores de pressão de água
 
 **Software:**
 
-Aplicativo mobile para usuários (frontend e backend)
-API de integração (Climatempo)
-Sistema de alertas (Backend)
-Banco de dados
+* Aplicativo mobile para usuários (frontend e backend)
+* API de integração (Climatempo)
+* Sistema de alertas (Backend)
+* Banco de dados
 
 **Documentação:**
 
-Documento de planejamento do projeto
-Documento de requisitos
-Análise de riscos
-Plano de gerenciamento
-
-**Canvas**
-
-Modelos de negócio
-Artefatos de Desenvolvimento:
-Código-fonte (firmware do dispositivo e app
-JSONs gerados para relatório de chuvas e enchentes
-Scripts de teste e automação
+* Canvas
+* Planejamento Projeto
+* Documento de requisitos
+* Análise de riscos
+* Modelos de negócio
 
 # Cronograma de Desenvolvimento
 
