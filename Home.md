@@ -47,17 +47,15 @@ O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Bra
 **Software:**
 
 * Aplicativo mobile para usuários (frontend e backend)
-* API de integração (Climatempo)
-* Sistema de alertas (Backend)
+* API de integração (Xweather)
+* Sistema de alertas
 * Banco de dados
 
 **Documentação:**
 
 * Canvas
 * Planejamento do Projeto
-* Documento de requisitos
-* Análise de riscos
-* Modelos de negócio
+* Plano de Gestão de Configuração de Software
 
 # Cronograma de Desenvolvimento
 
