@@ -54,7 +54,7 @@ O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Bra
 **Documentação:**
 
 * Canvas
-* Planejamento Projeto
+* Planejamento do Projeto
 * Documento de requisitos
 * Análise de riscos
 * Modelos de negócio
