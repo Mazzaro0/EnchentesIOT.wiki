@@ -35,6 +35,39 @@ O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Bra
 * RNF01 - Apenas agentes de segurança pública podem emitir um sinal de pedido de ajuda.
 * RNF02 - A placa enviará informações somente em caso de chuvas moderadas ou fortes.
 
+# Lista de Itens de Configurações
+
+Os principais Itens de Configuração (ICs) são os elementos fundamentais que serão versionados, controlados e monitorados ao longo do projeto. Eles incluem:
+
+**Hardware:**
+
+Placa IoT (ESP32)
+Pluviômetro
+Microcontrolador para leitura e envio de dados
+Sensores de pressão de água
+
+**Software:**
+
+Aplicativo mobile para usuários (frontend e backend)
+API de integração (ex: Climatempo)
+Sistema de alertas (backend)
+Banco de dados para armazenamento de históricos climáticos
+
+**Documentação:**
+
+Documento de planejamento do projeto
+Documento de requisitos
+Análise de riscos
+Plano de gerenciamento
+
+**Canvas**
+
+Modelos de negócio
+Artefatos de Desenvolvimento:
+Código-fonte (firmware do dispositivo e app
+JSONs gerados para relatório de chuvas e enchentes
+Scripts de teste e automação
+
 # Cronograma de Desenvolvimento
 
 ![](https://github.com/Mazzaro0/EnchentesIOT/blob/98ba0458db8791f2cbff740acad6362895edbd44/CronogramaEnchentes.png)
