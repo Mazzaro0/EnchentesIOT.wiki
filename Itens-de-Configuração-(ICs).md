@@ -14,3 +14,23 @@
 | IC10    | Documentação  | Planejamento do Projeto              | Documento que detalha as etapas, cronograma e objetivos do projeto. |
 | IC11    | Documentação  | Plano de Gestão de Configuração de Software | Estratégia para gerenciar versões, mudanças e a configuração do software ao longo do tempo. |
 | IC12    | Documentação  | Modelagem de Processos de Negócio     | Descrição e análise dos processos de negócios envolvidos no projeto. |
+
+## **Controle de Versionamento**
+
+Usaremos Git com Git Flow. Branches de funcionalidade saem de develop e são mergeadas por Pull Request com revisão obrigatória.
+
+| **IC**  | **Branch** | **Autor**                             | **Versão**                                   |
+|---------|---------------|--------------------------------------|-------------------------------------------------|
+| IC01    | Hardware      | Giulliano                   | v1.1  |
+| IC01    | Hardware      | Giulliano                   | v1.1 |
+| IC02    | Hardware      | Giulliano                         | v1.1 |
+| IC03    | Hardware      | Giulliano  | v1.1 |
+| IC04    | Hardware      | Giulliano         | v1.1 |
+| IC05    | Software      | Angelo      | v1.3 |
+| IC06    | Software      | Juan Galera         | v1.2 |
+| IC07    | Software      | Juan Galera                   | v1.2 |
+| IC08    | Software      | Juan Galera                      | v1.2 |
+| IC09    | Documentação  | Thiago                               | v1.0 |
+| IC10    | Documentação  | Thiago              | v1.0 |
+| IC11    | Documentação  | Thiago | v1.0 |
+| IC12    | Documentação  | Modelagem de Processos de Negócio     | v1.0 |
