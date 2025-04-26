@@ -1,3 +1,7 @@
+## **Diagrama de Casos de Uso**
+
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/ec3b6772052ab642eb6bb6c3ae872c27f77e1f41/usos.jpg)
+
 ## **Lista de Itens de Configurações (IC'S)**
 
 | **ID**  | **Categoria** | **Item**                             | **Descrição**                                   |
@@ -34,3 +38,11 @@ Usaremos Git com Git Flow. Branches de funcionalidade saem de develop e são mer
 | IC10    | Documentação  | Thiago              | v1.0 |
 | IC11    | Documentação  | Thiago | v1.0 |
 | IC12    | Documentação  | Modelagem de Processos de Negócio     | v1.0 |
+
+## **Cronograma de Entregas**
+
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/ec3b6772052ab642eb6bb6c3ae872c27f77e1f41/cronograma.jpg)
+
+## **Quadro Kanban**
+
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/ec3b6772052ab642eb6bb6c3ae872c27f77e1f41/kanbvan.jpg)
