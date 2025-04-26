@@ -25,19 +25,19 @@ Usaremos Git com Git Flow. Branches de funcionalidade saem de develop e são mer
 
 | **IC**  | **Branch** | **Autor**                             | **Versão**                                   |
 |---------|---------------|--------------------------------------|-------------------------------------------------|
-| IC01    | Hardware      | Giulliano                   | v1.1  |
-| IC01    | Hardware      | Giulliano                   | v1.1 |
-| IC02    | Hardware      | Giulliano                         | v1.1 |
-| IC03    | Hardware      | Giulliano  | v1.1 |
-| IC04    | Hardware      | Giulliano         | v1.1 |
-| IC05    | Software      | Angelo      | v1.3 |
-| IC06    | Software      | Juan Galera         | v1.2 |
-| IC07    | Software      | Juan Galera                   | v1.2 |
-| IC08    | Software      | Juan Galera                      | v1.2 |
-| IC09    | Documentação  | Thiago                               | v1.0 |
-| IC10    | Documentação  | Thiago              | v1.0 |
-| IC11    | Documentação  | Thiago | v1.0 |
-| IC12    | Documentação  | Modelagem de Processos de Negócio     | v1.0 |
+| IC01    | firmware-placa | Giulliano                   | v1.1  |
+| IC01    | firmware-placa      | Giulliano                   | v1.1 |
+| IC02    | firmware-placa      | Giulliano                         | v1.1 |
+| IC03    | firmware-placa    | Giulliano  | v1.1 |
+| IC04    | firmware-placa   | Giulliano         | v1.1 |
+| IC05    | frontend      | Angelo      | v1.3 |
+| IC06    | api-backend | Juan Galera         | v1.2 |
+| IC07    | api-backend      | Juan Galera                   | v1.2 |
+| IC08    | servidor      | Juan Galera                      | v1.2 |
+| IC09    | documentação  | Thiago                               | v1.0 |
+| IC10    | documentação  | Thiago              | v1.0 |
+| IC11    | documentação  | Thiago | v1.0 |
+| IC12    | documentação  | Thiago     | v1.0 |
 
 ## **Cronograma de Entregas**
 
