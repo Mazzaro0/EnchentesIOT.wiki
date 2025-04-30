@@ -18,13 +18,3 @@
 
 - **RN07 - Priorização de Áreas Críticas:**  
   Em caso de múltiplos alertas simultâneos, o sistema irá prever as regiões mais afetadas e informar os agentes de segurança pública sobre as regiões de maior risco, baseando-se em dados históricos e previsão meteorológica.
-
----
-
-### 5.2 Especificação de Requisitos Não Funcionais
-
-- **RNF01 – Restrição da Notificação de Ajuda:**  
-  Apenas agentes de segurança pública podem emitir o sinal de chegada da ajuda, evitando alarmes falsos de assistência ou evacuação.
-
-- **RNF02 – Restrição do Envio de Informações sobre Chuva:**  
-  A placa enviará notificações apenas em casos de chuva moderada ou forte, evitando gerar preocupação desnecessária para a população.
