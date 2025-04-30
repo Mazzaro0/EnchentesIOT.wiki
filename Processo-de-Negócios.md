@@ -14,3 +14,6 @@
 ## Leitura de alerta de enchente
 ![](https://github.com/Mazzaro0/EnchentesIOT/blob/d38b338d7464cb79923bca9e996e9c350cc606ad/alertaenchente.png)
 
+## Diagrama de Casos de Usos
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/7006ef5975bd5ec0f341cabbf3380996da72c0f1/casosdeusos.png)
+
