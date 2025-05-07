@@ -9,5 +9,4 @@
 + [Análise de Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Analise-de-Servi%C3%A7os)
   - [Serviços Identificados](https://github.com/Mazzaro0/EnchentesIOT/wiki/Servi%C3%A7os-Identificados)
   - [Camada de Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Camada-de-Servi%C3%A7os)
-
-
+  - [Cenário de Reuso](https://github.com/Mazzaro0/EnchentesIOT/wiki/Cen%C3%A1rio-de-Reuso)
