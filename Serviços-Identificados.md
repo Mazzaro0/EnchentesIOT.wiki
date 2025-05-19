@@ -1,6 +1,6 @@
 ### Serviço Pluviômetro
 
-![](imagens/servicopluviometro.png)
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/632ce1301fa4adbd88a129971da76d6e70649877/imagens/servicopluviometro.png)
 
 ### Serviço Envio de Informação da Placa IOT
 
