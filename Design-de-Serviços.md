@@ -1,1 +1,1 @@
-asdas
+Este documento tem por objetivo estabelecer o Design dos serviços que irão compor um sistema de previsão de enchentes baseado em IoT, onde será definido o esquema de mensagens dos serviços, as interfaces dos serviços, as políticas e SLA’s dos serviços e o diagrama de realização dos serviços.
