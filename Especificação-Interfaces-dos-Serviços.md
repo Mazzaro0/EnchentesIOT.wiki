@@ -14,4 +14,4 @@
 ![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/interfaceajuda.png?raw=true)
 
 ### Serviço Área
-![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/interfacearea.jpg?raw=true)
+![](https://raw.githubusercontent.com/Mazzaro0/EnchentesIOT/main/imagens/interfacearea.jpg?raw=true)
