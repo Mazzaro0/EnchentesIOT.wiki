@@ -12,6 +12,8 @@
   - [Cenário de Reuso](https://github.com/Mazzaro0/EnchentesIOT/wiki/Cen%C3%A1rio-de-Reuso)
 + [Design de Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Design-de-Servi%C3%A7os)
   - [Especificação dos Esquemas de Mensagens dos Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Especificar-os-Esquemas-de-Mensagens-dos-Servi%C3%A7os)
+  - [Especificação Interfaces dos Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Especifica%C3%A7%C3%A3o-Interfaces-dos-Servi%C3%A7os)
+
 
 
 
