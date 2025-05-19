@@ -1,9 +1,17 @@
 ## Serviço de Pluviômetro
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/796a9a3e929053230c3958346e6dae9914010936/imagens/2.1.png)
 
 ## Serviço Envio de informações da placa IoT
-![](https://github.com/Mazzaro0/EnchentesIOT/blob/4b07ca019914596108b0104aeceb37e807fc33bc/1.2.png)
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/796a9a3e929053230c3958346e6dae9914010936/imagens/2.2.png)
 
-![](https://github.com/Mazzaro0/EnchentesIOT/blob/4b07ca019914596108b0104aeceb37e807fc33bc/1.4.png)
+## Serviço Login
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/796a9a3e929053230c3958346e6dae9914010936/imagens/2.3.png)
 
-## 
-![](https://github.com/Mazzaro0/EnchentesIOT/blob/4b07ca019914596108b0104aeceb37e807fc33bc/1.5.png)
+## Serviço Enviar Ajuda
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/796a9a3e929053230c3958346e6dae9914010936/imagens/2.4.png)
+
+## Serviço Chuva
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/796a9a3e929053230c3958346e6dae9914010936/imagens/2.5.png)
+
+## Serviço de Área
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/796a9a3e929053230c3958346e6dae9914010936/imagens/2.6.png)
