@@ -11,5 +11,8 @@
   - [Camada de Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Camada-de-Servi%C3%A7os)
   - [Cenário de Reuso](https://github.com/Mazzaro0/EnchentesIOT/wiki/Cen%C3%A1rio-de-Reuso)
 + [Design de Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Design-de-Servi%C3%A7os)
+  - [Especificação dos Esquemas de Mensagens dos Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Especificar-os-Esquemas-de-Mensagens-dos-Servi%C3%A7os)
+
+
 
 
