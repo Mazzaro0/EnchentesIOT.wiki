@@ -1,5 +1,5 @@
 ### Serviço Pluviômetro
-![](https://github.com/Mazzaro0/EnchentesIOT/blob/537dbe7a939e41c70cc4794f39fa532d86a0d1ce/imagens/3.1.png)
+![](https://raw.githubusercontent.com/Mazzaro0/EnchentesIOT/main/imagens/3.1.png)
 
 ### Serviço Envio de Infomações da Placa IoT
 ![](https://github.com/Mazzaro0/EnchentesIOT/blob/537dbe7a939e41c70cc4794f39fa532d86a0d1ce/imagens/3.2.png)
