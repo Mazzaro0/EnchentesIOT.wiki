@@ -8,10 +8,10 @@
 ![Interface Login](https://raw.githubusercontent.com/Mazzaro0/EnchentesIOT/main/imagens/intefacelogin.png)
 
 ### Serviço Chuva
-![](https://raw.githubusercontent.com/Mazzaro0/EnchentesIOT/main/imagens/interfacechuva.png)
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/interfacechuva.png?raw=true)
 
 ### Serviço Enviar Ajuda
-![](https://raw.githubusercontent.com/Mazzaro0/EnchentesIOT/main/imagens/intefaceajuda.png)
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/interfaceajuda.png?raw=true)
 
 ### Serviço Área
 ![](https://raw.githubusercontent.com/Mazzaro0/EnchentesIOT/main/imagens/intefacearea.png)
