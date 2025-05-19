@@ -16,7 +16,7 @@
 
 ### Serviço Chuva
 
-![](https://github.com/Mazzaro0/EnchentesIOT/blob/dc40e6cdf7e8e821b4d41b055ae24727a80a5f7d/servicochuva.png)
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/632ce1301fa4adbd88a129971da76d6e70649877/imagens/servicochuva.png)
 
 ### Serviço Área
 
