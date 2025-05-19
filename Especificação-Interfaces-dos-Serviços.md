@@ -2,7 +2,7 @@
 ![](https://raw.githubusercontent.com/Mazzaro0/EnchentesIOT/main/imagens/interfacepluviometro.png)
 
 ### Serviço Envio de Infomações da Placa IoT
-![](https://raw.githubusercontent.com/Mazzaro0/EnchentesIOT/main/imagens/interfaceplacaiot.png)
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/interfaceplacaiot.jpg?raw=true)
 
 ### Serviço Login
 ![Interface Login](https://raw.githubusercontent.com/Mazzaro0/EnchentesIOT/main/imagens/intefacelogin.png)
