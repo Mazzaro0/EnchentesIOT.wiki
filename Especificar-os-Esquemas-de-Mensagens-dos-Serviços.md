@@ -5,7 +5,7 @@
 ![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/mensagemplacaiot.png?raw=true)
 
 ## Serviço Login
-![](https://raw.githubusercontent.com/usuario/repositorio/main/pasta/mensagemlogin.png)
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/mensagemlogin.jpg?raw=true)
 
 ## Serviço Enviar Ajuda
 ![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/mensagemajuda.png?raw=true)
@@ -14,4 +14,4 @@
 ![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/mensagemchuva.png?raw=true)
 
 ## Serviço de Área
-![](https://raw.githubusercontent.com/usuario/repositorio/main/pasta/mensagemarea.png)
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/mensagemarea.png?raw=true)
