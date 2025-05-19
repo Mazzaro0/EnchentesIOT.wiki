@@ -14,6 +14,8 @@
   - [Especificação dos Esquemas de Mensagens dos Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Especificar-os-Esquemas-de-Mensagens-dos-Servi%C3%A7os)
   - [Especificação Interfaces dos Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Especifica%C3%A7%C3%A3o-Interfaces-dos-Servi%C3%A7os)
   - [Especificar Políticas e SLA’s das Operações dos Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Especifica%C3%A7%C3%A3o-Pol%C3%ADticas-e-SLA%E2%80%99s-das-Opera%C3%A7%C3%B5es-dos-Servi%C3%A7os)
+  - [SLA's](https://github.com/Mazzaro0/EnchentesIOT/wiki/SLA%E2%80%99s)
+
 
 
 
