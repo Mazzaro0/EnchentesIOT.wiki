@@ -8,7 +8,7 @@
 ![](https://raw.githubusercontent.com/usuario/repositorio/main/pasta/mensagemlogin.png)
 
 ## Serviço Enviar Ajuda
-![](https://raw.githubusercontent.com/usuario/repositorio/main/pasta/mensagemajuda.png)
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/mensagemajuda.png?raw=true)
 
 ## Serviço Chuva
 ![](https://raw.githubusercontent.com/usuario/repositorio/main/pasta/mensagemchuva.png)
