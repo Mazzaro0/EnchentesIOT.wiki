@@ -1,5 +1,7 @@
 # 🌧️ Enchentes IoT
 
+![](https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/LogoEnchentes.png?raw=true)
+
 ## Visão Geral do Projeto
 
 **Enchentes IoT** é um sistema inteligente de monitoramento e alerta de enchentes com base em dispositivos IoT (Internet das Coisas), voltado à proteção da população brasileira contra desastres naturais causados por chuvas intensas. Utilizando sensores conectados a microcontroladores, o sistema detecta os níveis de precipitação e pressão da água em tempo real e envia notificações para cidadãos e agentes de segurança pública, permitindo ações rápidas de evacuação e resposta emergencial.
