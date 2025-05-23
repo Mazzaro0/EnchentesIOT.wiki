@@ -15,6 +15,7 @@
   - [Especificação Interfaces dos Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Especifica%C3%A7%C3%A3o-Interfaces-dos-Servi%C3%A7os)
   - [Especificação das Políticas](https://github.com/Mazzaro0/EnchentesIOT/wiki/Especifica%C3%A7%C3%A3o-das-Pol%C3%ADticas)
   - [SLA's](https://github.com/Mazzaro0/EnchentesIOT/wiki/SLA%E2%80%99s)
++ [Planejamento do Projeto](https://github.com/Mazzaro0/EnchentesIOT/wiki/Planejamento-do-Projeto)
 
 
 
