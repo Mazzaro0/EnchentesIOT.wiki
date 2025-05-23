@@ -19,8 +19,5 @@
   - [SLA's](https://github.com/Mazzaro0/EnchentesIOT/wiki/SLA%E2%80%99s)
 + [Planejamento do Projeto](https://github.com/Mazzaro0/EnchentesIOT/wiki/Planejamento-do-Projeto)
 
-https://github.com/Mazzaro0/EnchentesIOT/wiki/Opera%C3%A7%C3%B5es-Candidatas-e-Casos-de-Uso
-
-
 
 
