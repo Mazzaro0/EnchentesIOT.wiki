@@ -7,7 +7,7 @@
   - [Especificação das Regras de Negócios](https://github.com/Mazzaro0/EnchentesIOT/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Neg%C3%B3cio)
   - [Especificação de Requisitos não funcionais](https://github.com/Mazzaro0/EnchentesIOT/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos-N%C3%A3o-Funcionais)
 + Análise de Serviços
-  - [Análise de Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Analise-de-Servi%C3%A7os)
+  - [Operações Candidatas e Casos de Uso](https://github.com/Mazzaro0/EnchentesIOT/wiki/Analise-de-Servi%C3%A7os)
   - [Serviços Identificados](https://github.com/Mazzaro0/EnchentesIOT/wiki/Servi%C3%A7os-Identificados)
   - [Camada de Serviços](https://github.com/Mazzaro0/EnchentesIOT/wiki/Camada-de-Servi%C3%A7os)
   - [Cenário de Reuso](https://github.com/Mazzaro0/EnchentesIOT/wiki/Cen%C3%A1rio-de-Reuso)
