@@ -1,6 +1,6 @@
 # 🌧️ Enchentes IoT
 
-<img src="https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/LogoEnchentes.png?raw=true" alt="Logo Enchentes IoT" width="500" height="400"/>
+<img src="https://github.com/Mazzaro0/EnchentesIOT/blob/main/imagens/LogoEnchentes.png?raw=true" alt="Logo Enchentes IoT" width="500" height="500"/>
 
 ## Visão Geral do Projeto
 
