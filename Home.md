@@ -60,16 +60,6 @@ Nos últimos anos, as enchentes no Brasil causaram **centenas de mortes** e prej
 
 ---
 
-## 📄 Documentação Relacionada
-
-- [Planejamento do Projeto](./Planejamento-do-Projeto)
-- [Modelagem de Processos e Casos de Uso](./Modelagem-de-Processos)
-- [Análise de Serviços](./Analise-de-Servicos)
-- [Teste e Métricas de Serviço](./Teste-e-Metricas)
-- [Especificação de Requisitos](./Especificacao-de-Requisitos)
-
----
-
 ## 📚 Referências
 
 - [IOTFlood (IFAL)](https://www2.ifal.edu.br/ppgtec/publicacoes/arquivos/publicacoes-2020/iotflood-uma-solucao-baseada-em-internet-das-coisas-para-monitoramento-de-enchentes-de-grandes-proporcoes-em-tempo-real.pdf)
