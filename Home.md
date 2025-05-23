@@ -1,57 +1,81 @@
-# **Enchentes IOT**
+# 🌧️ Enchentes IoT
 
-![](https://github.com/Mazzaro0/EnchentesIOT/blob/ba50e2eac937e50ecfdca8dbf57da33234f498b1/Canvasenchentesv2.png)
+## Visão Geral do Projeto
 
-## **Visão Geral**
+**Enchentes IoT** é um sistema inteligente de monitoramento e alerta de enchentes com base em dispositivos IoT (Internet das Coisas), voltado à proteção da população brasileira contra desastres naturais causados por chuvas intensas. Utilizando sensores conectados a microcontroladores, o sistema detecta os níveis de precipitação e pressão da água em tempo real e envia notificações para cidadãos e agentes de segurança pública, permitindo ações rápidas de evacuação e resposta emergencial.
 
-O projeto **Enchentes IoT** busca reduzir os danos causados por enchentes no Brasil por meio de um sistema inteligente composto por uma placa IoT para medições de níveis de chuva e um aplicativo mobile que recebe e processa essas informações. O objetivo é proporcionar maior segurança à população e auxiliar agentes públicos na gestão de riscos.
+---
 
-## **Objetivos**
+## 🎯 Objetivo
 
-* Reduzir perdas causadas por enchentes com um protótipo de baixo custo.
-* Utilizar cálculos e métricas para previsão de alagamentos.
-* Desenvolver e testar o sistema em 5 meses.
-* Alertar cidadãos e agentes públicos sobre riscos iminentes.
+Desenvolver um aplicativo e sistema de suporte para:
+- Monitoramento em tempo real de chuvas e enchentes.
+- Emissão de alertas automáticos para áreas de risco.
+- Apoio às autoridades públicas para coordenação de ações emergenciais.
+- Acesso a dados históricos e relatórios meteorológicos por cidadãos.
 
-## **Software**
+---
 
-* Placa IoT para medir e enviar informações sobre níveis de chuva.
-* Aplicativo mobile para usuários acompanharem a situação das chuvas em tempo real.
-* Integração com API do Climatempo para validação dos dados coletados.
+## 🚨 Justificativa
 
-## **Requisitos Funcionais (RF)**
+Nos últimos anos, as enchentes no Brasil causaram **centenas de mortes** e prejuízos materiais incalculáveis. A falta de um sistema de alerta eficaz dificulta a prevenção e o salvamento de vidas. Este projeto nasce da necessidade urgente de:
+- Proteger a população de zonas de risco.
+- Promover a ação rápida de agentes de segurança pública.
+- Melhorar a infraestrutura de resposta a desastres com tecnologias modernas.
 
-* RF01 - A placa deve medir os níveis de chuva.
-* RF02 - A placa deve enviar informações do nível da chuva para o servidor.
-* RF03 - A placa deve alertar níveis alarmantes de chuva para os usuários.
-* RF04 - O sistema deve emitir um sinal quando ajuda estiver a caminho.
-* RF05 - O aplicativo deve permitir o cadastro de usuários.
-* RF06 - O aplicativo deve permitir login dos usuários.
-* RF07 - Após um temporal, as informações devem ser armazenadas.
-* RF08 - A placa deve conferir dados com a API do Climatempo.
+---
 
-## **Requisitos Não Funcionais (RNF)**
+## 🧠 Tecnologias e Arquitetura
 
-* RNF01 - Apenas agentes de segurança pública podem emitir um sinal de pedido de ajuda.
-* RNF02 - A placa enviará informações somente em caso de chuvas moderadas ou fortes.
+- **Dispositivos IoT (ESP32 + Pluviômetro):** Monitoramento local da chuva e pressão da água.
+- **API REST (Node.js + Express):** Comunicação entre o microcontrolador e o backend.
+- **Firebase Authentication:** Autenticação de cidadãos e agentes via conta gov.br.
+- **React Native:** Aplicativo mobile intuitivo para usuários e autoridades.
+- **Climatempo API:** Apoio à previsão meteorológica.
 
-## Cronograma de Desenvolvimento
+**Padrões Utilizados:**
+- **Observer Pattern** para alertas em tempo real.
+- Arquitetura **cliente-servidor** orientada a serviços.
 
-![](https://github.com/Mazzaro0/EnchentesIOT/blob/98ba0458db8791f2cbff740acad6362895edbd44/CronogramaEnchentes.png)
+---
 
-## Conclusão
+## 📦 Funcionalidades Principais
 
-O **Enchentes IoT** é uma solução inovadora para mitigar os impactos das chuvas intensas no Brasil. Com um sistema acessível e eficiente, buscamos oferecer alertas em tempo real e melhorar a segurança da população. O sucesso do projeto depende do comprometimento da equipe e da colaboração entre cidadãos, agentes públicos e prefeituras.
+- Registro de chuva e pressão via sensores.
+- Análise e envio de relatórios de enchente.
+- Notificações push para cidadãos em regiões afetadas.
+- Acesso a histórico de chuvas e alertas por região.
+- Emissão de alerta “ajuda a caminho” por agentes autenticados.
 
-## Equipe do Projeto
+---
 
-**Thiago Monteiro Tinoni** - Product Owner (P.O.)
+## 🧑‍🤝‍🧑 Equipe de Desenvolvimento
 
-**Angelo Gabriel Vasconcelos Baptista** - Desenvolvedor Frontend / Mobile
+| Nome                                  | RA              |
+|---------------------------------------|------------------|
+| **Thiago Monteiro Tinonin**           | 22.122.044-5     |
+| **Angelo G. Vasconcelos Baptista**    | 22.122.081-7     |
+| **Giulliano Mazzaro de Camargo**      | 22.121.024-8     |
+| **Juan Caio Paronitti Galera**        | 22.122.067-6     |
 
-**Juan Caio Paronitti Galera** - Desenvolvedor Backend
+---
 
-**Giulliano Mazzaro de Camargo** - Desenvolvedor IoT / Firmware
+## 📄 Documentação Relacionada
 
+- [Planejamento do Projeto](./Planejamento-do-Projeto)
+- [Modelagem de Processos e Casos de Uso](./Modelagem-de-Processos)
+- [Análise de Serviços](./Analise-de-Servicos)
+- [Teste e Métricas de Serviço](./Teste-e-Metricas)
+- [Especificação de Requisitos](./Especificacao-de-Requisitos)
 
+---
 
+## 📚 Referências
+
+- [IOTFlood (IFAL)](https://www2.ifal.edu.br/ppgtec/publicacoes/arquivos/publicacoes-2020/iotflood-uma-solucao-baseada-em-internet-das-coisas-para-monitoramento-de-enchentes-de-grandes-proporcoes-em-tempo-real.pdf)
+- [Climatempo API](https://advisor.climatempo.com.br)
+- [Alagou App](https://conic-semesp.org.br/anais/files/2019/trabalho-1000003062.pdf)
+
+---
+
+> Projeto desenvolvido para a disciplina de **Tópicos Avançados de Engenharia de Software**, do curso de **Ciências da Computação** do **Centro Universitário FEI**.
